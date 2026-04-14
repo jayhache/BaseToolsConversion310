@@ -1,0 +1,6 @@
+{
+    "version": "3.10",
+    "entry_point": "Input\\main.pyz",
+    "tool_package": "ayx_plugins",
+    "tool_name": "MultipleOutputs"
+}
